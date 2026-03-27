@@ -1,0 +1,151 @@
+:root {
+    --bege-claro: #F2F0E4;
+    --bege: #D9BD8B;
+    --roxo: #732257;
+    --roxoclaro: #6D76A6;
+    --roxoazulado: #161C5C;
+    --branco: #fff;
+    --preto: #000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    background: var(--bege-claro);
+}
+ 
+
+.linha-menu {
+    display: flex;
+    align-items: center;
+}
+ 
+.linha-menu span {
+    height: 10px;  
+    flex: 2;      
+}
+ 
+.linha-esq {
+    background-color: var(--roxo);
+    border-radius: 4px;  
+}
+ 
+.linha-dir {
+    background-color: var(--roxoclaro);
+    border-radius: 4px;  
+}
+ 
+.logo-menu {
+    width: 60px;
+    padding-top: 25px;            
+}
+
+/*LOGIN*/
+ 
+.login-area {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+ 
+.login-box {
+    background: var(--roxoazulado);
+    padding: 30px;
+    border-radius: 18px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+ 
+.login-box input {
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+.login-box p {
+    text-align: center;
+    color: var(--branco);
+    font-size: 12px;
+    cursor: pointer;
+    font-family: 'Story Script', cursive;
+}
+
+.login-box p:hover {
+    text-decoration:underline;
+}
+
+button {
+    text-align: center;
+    color: var(--branco);
+    background-color: var(--roxoclaro);
+    border-radius: 30px;
+    padding: 5px;
+    border: none;
+    font-family: 'Story Script', cursive;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--branco);
+    color: var(--bege);
+}
+ 
+.register-box {
+    border: 8px solid var(--bege);
+    border-radius: 30px;
+    width: 40%;
+    padding: 20px 30px;
+    text-align: center;
+    font-family: 'Story Script', cursive;
+}
+ 
+.register-box button {
+    margin-top: 10px;
+    background: var(--roxoazulado);
+    color: var(--branco);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Story Script', cursive;
+}
+
+.register-box button:hover {
+    color: var(--bege);
+    background-color: #f4f4f4;
+}
+
+
+ 
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+ 
+    .desktop-nav {
+        display: none;
+    }
+ 
+    .logo-menu{
+        width: 20px;
+        padding-top: 15px;
+    }
+        
+    .login-box {
+        width: 100%;
+        max-width: 260px;
+    }
+ 
+    .register-box {
+        width: 90%;
+    }
+
+}
+ 

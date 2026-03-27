@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+ 
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body{
+    background: #F6DFB4;
+    font-family: "Story Script", sans-serif;
+}
+
+.linha-menu {
+    display: flex;
+    align-items: center;
+}
+ 
+.linha-menu span {
+    height: 10px;  
+    flex: 2;      
+}
+ 
+.linha-esq {
+    background-color: #732257;
+    border-radius: 4px;  
+}
+ 
+.linha-dir {
+    background-color: #6d76a6;
+    border-radius: 4px;  
+}
+ 
+.logo-menu {
+    width: 20px;
+    padding-top: 15px;            
+}
+ 
+.container{
+    min-height: 100vh;
+    margin-top: -130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+ 
+.cadastre-se{
+    border-radius: 20px;
+    background: #161c5c;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 30px 20px;
+    width: 100%;
+    max-width: 500px;
+}
+ 
+.titulo{
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+ 
+.box input{
+    border-radius: 30px;
+    padding: 15px;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+}
+ 
+button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 15px;
+    width: 100%;
+    max-width: 300px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+ 
+.box input, button{
+    font-family: "Story Script", sans-serif;
+}
+ 
+button:hover{
+    background-color: #6d76a6;
+    color: #F2F0E4;
+}
+ 
+/* Responsivo mobile*/
+@media (max-width: 480px) {
+
+    .cadastre-se {
+        padding: 20px 15px;
+    }
+ 
+    .titulo {
+        font-size: 18px;
+    }
+ 
+    .box input {
+        padding: 12px;
+        font-size: 15px;
+    }
+ 
+    button {
+        padding: 12px;
+        font-size: 15px;
+    }
+}

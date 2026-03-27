@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+:root {
+    --roxo-claro: #6D76A6;
+    --roxo-escuro: #1b1f5e;
+    --bege: #d9bd8b; 
+    --roxo: #732257;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bege);
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    gap: 40px;
+    position: relative;
+    font-family: 'Story Script', sans-serif;
+}
+ 
+.menu {
+    margin-right: auto;
+}
+ 
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+ 
+.menu li a {
+    text-decoration: none;
+    color: var(--roxo-escuro);
+    font-weight: 560;
+    font-size: 20px;
+}
+
+.menu li a:hover {
+    color: #f4f4f4;
+
+}
+
+.menu-icon {
+    display: none;
+    font-size: 34px;
+    color: var(--roxo-escuro);
+    cursor: pointer;
+}
+
+.menu-icon2 {
+    display: none;
+    font-size: 34px;
+    color: var(--roxo-escuro);
+    cursor: pointer;
+    align-items: right;
+}
+ 
+#menu-toggle {
+    display: none;
+}
+
+.user {
+    display: none;
+}
+
+.linha-menu {
+    display: flex;
+    align-items: center;
+}
+ 
+.linha-menu span {
+    height: 10px;  
+    flex: 2;      
+}
+ 
+.linha-esq {
+    background-color: var(--roxo);
+    border-radius: 4px;  
+}
+ 
+.linha-dir {
+    background-color: var(--roxo-claro);
+    border-radius: 4px;  
+}
+ 
+.logo-menu {
+    width: 150px;
+    padding-top: 25px;            
+}
+
+ 
+/* TÍTULO */
+.titulo {
+    background-color: var(--roxo-escuro);
+    color: #fff;
+    text-align: center;
+    width: 250px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 30px;
+    margin-top: 3vw;
+    font-family: 'Story Script', sans-serif;
+}
+ 
+/* CAIXAS */
+.box, .box-2, .box-sabores {
+    background-color: var(--roxo-claro);
+    margin: 20px auto;
+    width: 85%;
+    padding: 25px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    font-family: 'Story Script', sans-serif;
+}
+ 
+/* ITENS */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+ 
+/* INPUT PESO */
+.peso {
+    width: 180px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+ 
+/* SABORES */
+.box-sabores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-sabores label {
+    text-align: center;
+}
+ 
+/* Concluir */
+.btn{
+  background-color: var(--roxo-escuro);
+  color: #fff;
+  width: 180px;
+  margin: 25px auto;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 15px;
+  font-size: 20px;
+  font-family: 'Story Script', sans-serif;
+  text-align: center;
+  display: block;
+}
+
+.btn:hover {
+    background-color: #f4f4f4;
+    color: #d9bd8b;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--roxo);
+    margin-top: 60px;
+    padding: 15px 30px;
+    font-family: 'Story Script';
+}
+ 
+footer .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--bege);
+    gap: 20px;
+    font-size: 19px;
+}
+ 
+footer img {
+    width: 90px;
+}
+ 
+footer .icons {
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+}
+
+footer .icons a {
+    color: var(--bege);
+}
+ 
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    
+    .menu-icon {
+        display: block;
+    }
+
+    .menu-icon2{
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--bege);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 15px;
+        z-index: 1000;
+    }
+
+    #menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+    footer .content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    
+    .menu-icon {
+        display: block;
+    }
+
+    .menu-icon2{
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--bege);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 15px;
+        z-index: 1000;
+    }
+
+    #menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+    footer .content {
+        flex-direction: column;
+        text-align: center;
+    }
+}

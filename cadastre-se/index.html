@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se</title>
+    <link rel="stylesheet" href="./css/styles.css">   
+</head>
+ 
+<body>
+    
+    <div class="linha-menu">
+        <span class="linha-esq"></span>
+        <img src="./img/logo-ateatampa.png">
+        <span class="linha-dir"></span>
+    </div>
+   
+    <main class="container">
+        <form id="form-registo" class="cadastre-se">
+            <h1 class="titulo">Cadastre-se</h1>
+            <hr>
+            
+            <div class="box">
+                <input type="text" id="nome" name="nome" placeholder="Nome Completo:" required>
+                <input type="email" id="email" name="email" placeholder="Email:" required>
+                <input type="text" id="telefone" name="telefone" placeholder="Tel (com DDD):" maxlength="15" required>
+                <input type="password" id="senha" name="senha" placeholder="Senha (mín. 8 caracteres, letras e números):" minlength="8" required>
+                <input type="text" id="endereco" name="endereco" placeholder="Endereço Completo:" required>
+            </div>
+            
+            <div id="mensagem-erro" style="color: red; margin-bottom: 15px; font-weight: bold; text-align: center;"></div>
+
+            <div>
+                <button type="submit">Enviar</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="../script.js"></script>
+ 
+</body>
+</html>

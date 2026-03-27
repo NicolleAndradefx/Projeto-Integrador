@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de pedidos</title>
+ 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/css pedidos/styles.css">
+</head>
+<body>
+ 
+<header>
+    <nav class="navbar">
+ 
+        <input type="checkbox" id="menu-toggle">
+ 
+        <label for="menu-toggle" class="menu-icon">
+            <i class="bi bi-list"></i>
+        </label>
+ 
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="personalizacao.html">Personalização</a></li>
+        </ul>
+ 
+        <div class="pesquisar">
+            <input type="text" placeholder="Pesquisar">
+            <i class="bi bi-search"></i>
+        </div>
+ 
+    </nav>
+ 
+    <div class="linha-menu">
+        <span class="linha-esq"></span>
+        <img src="./img/img pedidos/logo-ateatampa.png" class="logo-menu">
+        <span class="linha-dir"></span>
+    </div>
+</header>
+ 
+<section>
+    <h3>Menu</h3>
+ 
+    <div class="card">
+        <p>Bolo de mousse de maracujá, calda de maracujá e com massa branca levemente molhada.</p>
+        <img src="./img/img pedidos/midia_maracuja.png" alt="Bolo de maracujá">
+    </div>
+ 
+    <div class="card">
+        <p>Bolo de mousse de limão, com raspas de limão com massa branca levemente molhada.</p>
+        <img src=".//img/img pedidos/midia__limao.png" alt="Bolo de limão">
+    </div>
+ 
+    <div class="card">
+        <p>Bolo de Brigadeiro, com ganache de chocolate, massa de chocolate levemente molhado.</p>
+        <img src="./img/img pedidos/midia-brigadeiro.png" alt="Bolo de brigadeiro">
+    </div>
+
+    <button>Ir para pagamento</button>
+</section>
+ 
+<footer>
+    <div class="box">
+        <div class="content">
+            <div class="logo">
+                <img src="./img/img pedidos/logo-ateatampa.png">
+            </div>
+ 
+            <div class="e-mail">
+                <p><strong>E-mail:</strong><br>contatoateatampa@gmail.com</p>
+            </div>
+ 
+            <div class="number">
+                <p><strong>Contato:</strong><br>(11) 97717-8338</p>
+            </div>
+ 
+            <div class="socials">
+                <p><strong>Instagram:</strong><br>@ate_a_tampa</p>
+            </div>
+ 
+            <div class="icons">
+                <i class="bi bi-whatsapp"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-facebook"></i>
+                
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+const toggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('.menu');
+
+toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+});
+</script>
+</body>
+</html>
